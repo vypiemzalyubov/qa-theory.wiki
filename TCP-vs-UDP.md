@@ -1,5 +1,3 @@
-## TCP vs UDP
-
 ### 1. Connection-oriented vs connectionless
 
 <div align='center'>
