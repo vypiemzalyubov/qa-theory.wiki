@@ -140,3 +140,4 @@ TCP Congestion Control - что это?
 - [TCP и UDP, или Два столпа Интернета](https://habr.com/ru/articles/711578/)
 - [TCP против UDP или будущее сетевых протоколов](https://habr.com/ru/companies/oleg-bunin/articles/461829/)
 - [Когда TCP быстрее UDP](https://habr.com/ru/companies/ruvds/articles/598615/)
+- [Основы компьютерных сетей. Тема №3. Протоколы нижних уровней (транспортного, сетевого и канального)](https://habr.com/ru/articles/308636/)
