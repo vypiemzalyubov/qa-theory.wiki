@@ -142,3 +142,4 @@ TCP Congestion Control - что это?
 - [Когда TCP быстрее UDP](https://habr.com/ru/companies/ruvds/articles/598615/)
 - [Основы компьютерных сетей. Тема №3. Протоколы нижних уровней (транспортного, сетевого и канального)](https://habr.com/ru/articles/308636/)
 - [На замену TCP: обсуждение протокола QUIC](https://habr.com/ru/companies/vasexperts/articles/509630/)
+- [Транспортный протокол QUIC приняли в качестве стандарта RFC 9000](https://habr.com/ru/companies/globalsign/articles/560342/)
