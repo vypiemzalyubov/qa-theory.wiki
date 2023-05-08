@@ -136,7 +136,7 @@ TCP Congestion Control - что это?
 
 Время, когда UDP сияет ярче, чем TCP, - это когда скорость имеет решающее значение, например, при потоковой передаче видео, VPN или онлайн-играх.
 
-#### Другие материалы по теме:
+#### Другие материалы по теме
 - [TCP и UDP, или Два столпа Интернета](https://habr.com/ru/articles/711578/)
 - [TCP против UDP или будущее сетевых протоколов](https://habr.com/ru/companies/oleg-bunin/articles/461829/)
 - [Когда TCP быстрее UDP](https://habr.com/ru/companies/ruvds/articles/598615/)
