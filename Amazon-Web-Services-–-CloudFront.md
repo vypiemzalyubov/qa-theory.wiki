@@ -1,1 +1,1 @@
-.
+https://coderlessons.com/tutorials/veb-razrabotka/izuchite-amazon-web-services/amazon-web-services-cloudfront
